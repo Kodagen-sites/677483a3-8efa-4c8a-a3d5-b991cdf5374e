@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Locked palette: Burnt Sienna & Sand */
+  --bg-primary: #F5EDE3;
+  --bg-secondary: #E5C9A8;
+  --bg-tertiary: #EFE0CE;
+  --bg-accent: #3B2418;
+  --accent: #B3542D;
+  --accent-soft: #C9714A;
+  --ink: #3B2418;
+  --ink-soft: #6B4A36;
+  --ink-faint: #9A7C67;
+  --surface: #FBF6EF;
+  --border: #DCC7AE;
+  --border-strong: #C4A88A;
+
+  /* Consumed by the cart / checkout templates via var() fallbacks. */
+  --color-bg: #F5EDE3;
+  --color-card: #FBF6EF;
+  --color-text: #3B2418;
+  --color-text-secondary: #6B4A36;
+  --color-border: #DCC7AE;
+  --color-primary: #B3542D;
+  --primary: #B3542D;
+  --primary-rgb: 179, 84, 45;
+  --text-secondary: #6B4A36;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg-primary);
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--ink);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--accent);
+  color: #F5EDE3;
+}
+
+h1, h2, h3, h4, .font-title {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.section-pad {
+  padding-block: clamp(48px, 6vw, 96px);
+}
+
+.shell {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .shell {
+    padding-inline: 2rem;
+  }
+}
+
+.eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.rule {
+  height: 1px;
+  background: var(--border);
+}
+
+.deckle {
+  box-shadow: 0 1px 0 var(--border), 0 18px 40px -28px rgba(59, 36, 24, 0.45);
+}
+
+.paper-grain {
+  background-image: radial-gradient(circle at 20% 20%, rgba(179, 84, 45, 0.05) 0, transparent 55%),
+    radial-gradient(circle at 80% 70%, rgba(59, 36, 24, 0.05) 0, transparent 50%);
+}
+
+.link-underline {
+  position: relative;
+}
+
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.link-underline:hover::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

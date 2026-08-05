@@ -1,0 +1,36 @@
+{
+  "bucket": "site-assets",
+  "projectId": "677483a3-8efa-4c8a-a3d5-b991cdf5374e",
+  "ref": "",
+  "images": {
+    "section-shop-hero": "https://images.unsplash.com/photo-1758366278790-6f90f277896f?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw2fHxwYXBlciUyMGdvb2RzJTIwc2hvcCUyMHNoZWxmfGVufDF8MHx8fDE3ODU5MjczNDV8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-work-hero": "https://images.unsplash.com/photo-1686041445654-f9d145e88e37?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHx3ZWRkaW5nJTIwc3RhdGlvbmVyeSUyMHRhYmxlJTIwc2V0dGluZ3xlbnwxfDB8fHwxNzg1OTI3MzQ1fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-contact-hero": "https://images.unsplash.com/photo-1557875497-0563f39b8d11?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw2fHxzdGF0aW9uZXJ5JTIwc3R1ZGlvJTIwZGVzayUyMHBhcGVyJTIwc2FtcGxlc3xlbnwxfDB8fHwxNzg1OTI3MzQ1fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-about-hero": "https://images.unsplash.com/photo-1645118801515-faca8487ef97?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw5fHxsZXR0ZXJwcmVzcyUyMHByaW50JTIwc3R1ZGlvJTIwd29ya3NwYWNlfGVufDF8MHx8fDE3ODU5MjczNDV8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-services-hero": "https://images.unsplash.com/photo-1738898179451-b5fc497f9f8e?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHx3ZWRkaW5nJTIwaW52aXRhdGlvbiUyMHN1aXRlJTIwZmxhdGxheXxlbnwxfDB8fHwxNzg1OTI3MzQ1fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-story": "https://images.unsplash.com/photo-1771440047826-0905683d1033?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxoYW5kcyUyMGZvbGRpbmclMjBwYXBlciUyMGNyYWZ0JTIwc3R1ZGlvfGVufDF8MHx8fDE3ODU5MjczNDZ8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "og-image": "https://images.unsplash.com/photo-1738898179451-b5fc497f9f8e?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw1fHxlbGVnYW50JTIwd2VkZGluZyUyMGludml0YXRpb24lMjBzdWl0ZXxlbnwxfDB8fHwxNzg1OTI3MzQ2fDA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&auto=format",
+    "section-cta": "https://images.unsplash.com/photo-1737276767785-6db7ac3bce0c?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHx3YXJtJTIwdGV4dHVyZWQlMjBjb3R0b24lMjBwYXBlciUyMGNsb3NldXB8ZW58MXwwfHx8MTc4NTkyNzM0Nnww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-showcase-2": "https://images.unsplash.com/photo-1646568779353-b9d2b903b3e1?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxfHx3YXglMjBzZWFsJTIwZW52ZWxvcGUlMjBjYWxsaWdyYXBoeXxlbnwxfDF8fHwxNzg1OTI3MzQ2fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-showcase-1": "https://images.unsplash.com/photo-1699662585330-4b81921f609d?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwyfHxsZXR0ZXJwcmVzcyUyMHdlZGRpbmclMjBpbnZpdGF0aW9uJTIwZGV0YWlsfGVufDF8MHx8fDE3ODU5MjczNDZ8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-wedding-invitations": "https://images.unsplash.com/photo-1738898179451-b5fc497f9f8e?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHx3ZWRkaW5nJTIwaW52aXRhdGlvbiUyMHN1aXRlJTIwZmxhdGxheXxlbnwxfDB8fHwxNzg1OTI3MzQ1fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-save-the-dates": "https://images.unsplash.com/photo-1758825178518-ca48833a6c57?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxMHx8c2F2ZSUyMHRoZSUyMGRhdGUlMjBjYXJkcyUyMHN0YXRpb25lcnl8ZW58MXwwfHx8MTc4NTkyNzM0N3ww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "product-marigold-suite": "https://images.unsplash.com/photo-1783818412147-fc24a0d05830?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxfHxnb2xkJTIwd2VkZGluZyUyMGludml0YXRpb24lMjBzdWl0ZXxlbnwxfDF8fHwxNzg1OTI3MzQ4fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-day-of-stationery": "https://images.unsplash.com/photo-1520245840179-a7d310e02cb6?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwcGxhY2UlMjBjYXJkJTIwdGFibGUlMjBzZXR0aW5nfGVufDF8MHx8fDE3ODU5MjczNDh8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "product-harmattan-suite": "https://images.unsplash.com/photo-1770757685458-738fe8c72ab6?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxMHx8bWluaW1hbCUyMGJlaWdlJTIwd2VkZGluZyUyMGludml0YXRpb258ZW58MXwxfHx8MTc4NTkyNzM0OHww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "product-lagos-print": "https://images.unsplash.com/photo-1780672823844-472314bd8096?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw1fHxmcmFtZWQlMjBib3RhbmljYWwlMjBhcnQlMjBwcmludHxlbnwxfDF8fHwxNzg1OTI3MzQ4fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "product-adire-save-the-date": "https://images.unsplash.com/photo-1730829807532-b721ff075331?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHxwYXR0ZXJuZWQlMjBzYXZlJTIwdGhlJTIwZGF0ZSUyMGNhcmR8ZW58MXwxfHx8MTc4NTkyNzM0OHww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "product-place-card-set": "https://images.unsplash.com/photo-1598100337294-ae4e223ecf78?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxMHx8Y2FsbGlncmFwaHklMjBwbGFjZSUyMGNhcmRzfGVufDF8MXx8fDE3ODU5MjczNDl8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "product-wax-seal-set": "https://images.unsplash.com/photo-1646568780058-e2c150d2bc6d?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHx3YXglMjBzZWFsJTIwc3RhbXAlMjBraXR8ZW58MXwxfHx8MTc4NTkyNzM0OXww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "scene-1-end": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/677483a3-8efa-4c8a-a3d5-b991cdf5374e/images/scene-1-end.png",
+    "scene-1-start": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/677483a3-8efa-4c8a-a3d5-b991cdf5374e/images/scene-1-start.png",
+    "service-custom-prints": "https://images.unsplash.com/photo-1616696269349-2d8821da8c2b?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwzfHxjdXN0b20lMjBwcmludHMlMjBFZGl0b3JpYWwlMjBwaG90b2dyYXBoJTIwb2YlMjBhJTIwZmluZS1hcnQlMjBnaWNsJUMzJUE5ZSUyMHByaW50aW5nJTIwY29ybmVyfGVufDF8MHx8fDE3ODU5Mjc5MzF8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-showcase-4": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/677483a3-8efa-4c8a-a3d5-b991cdf5374e/images/section-showcase-4.png",
+    "section-showcase-3": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/677483a3-8efa-4c8a-a3d5-b991cdf5374e/images/section-showcase-3.png"
+  },
+  "videos": {
+    "scene-1": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/677483a3-8efa-4c8a-a3d5-b991cdf5374e/videos/scene-1.mp4"
+  },
+  "frames": {},
+  "updatedAt": "2026-08-05T11:05:41.521Z"
+}

@@ -1,0 +1,7 @@
+Identical scene, camera, lens, lighting and palette as the start frame — same small sunlit Lagos paper studio, same linen table, same letterpress wedding invitation suite in the RIGHT THIRD of frame, same clear hazy negative space through the CENTER, same shallow-focus stack of sand paper at the left edge.
+
+The only difference: the drifting paper dust has settled slightly lower, the shaft of window light has crept a few centimetres further across the linen, and the vellum overlay has relaxed a fraction flatter. Everything else is pixel-consistent with the start frame — same composition, same framing, same exposure, same white balance, same shadow directions.
+
+Palette strictly: warm cream (#F5EDE3), sand (#E5C9A8), burnt sienna (#B3542D), deep espresso brown (#3B2418). No cool tones.
+
+Lighting: same single warm-dusk window key from frame-left, same golden-hour angle, same soft bloom. Photorealistic editorial still-life photography, visible paper fibre and letterpress deboss texture, subtle film grain, locked tripod camera. 16:9. No text, no lettering, no logos, no readable writing — blank embossed paper only. No people, no faces, no hands.
